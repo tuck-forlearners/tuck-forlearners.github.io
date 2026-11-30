@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuck Premium (coming soon) · Tuck for Learners</title>
+<meta name="description" content="Tuck Premium is coming: an AI study coach that builds quizzes from the questions you missed and explains why answers were wrong. Leave your email to hear when it's ready.">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://tuckforlearners.com/premium/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tuck for Learners">
+<meta property="og:title" content="Tuck Premium: an AI study coach, coming soon">
+<meta property="og:description" content="Tuck Premium is coming: an AI study coach that builds quizzes from the questions you missed and explains why answers were wrong. Leave your email to hear when it's ready.">
+<meta property="og:url" content="https://tuckforlearners.com/premium/">
+<meta property="og:image" content="https://tuckforlearners.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tuck the squirrel holding an acorn, next to: Tuck for learners. Study the questions you actually missed.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tuck Premium: an AI study coach, coming soon">
+<meta name="twitter:description" content="Tuck Premium is coming: an AI study coach that builds quizzes from the questions you missed and explains why answers were wrong. Leave your email to hear when it's ready.">
+<meta name="twitter:image" content="https://tuckforlearners.com/assets/og-image.png">
+<meta name="twitter:image:alt" content="Tuck the squirrel holding an acorn, next to: Tuck for learners. Study the questions you actually missed.">
+<style>
+  /* Same look as the home page. Fonts are bundled in assets/fonts/ (SIL Open Font License). */
+  @font-face { font-family: 'Fredoka'; src: url('../assets/fonts/fredoka-latin-wght-normal.woff2') format('woff2'); font-weight: 300 700; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: 'Fredoka'; src: url('../assets/fonts/fredoka-latin-ext-wght-normal.woff2') format('woff2'); font-weight: 300 700; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  @font-face { font-family: 'Figtree'; src: url('../assets/fonts/figtree-latin-wght-normal.woff2') format('woff2'); font-weight: 300 900; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: 'Figtree'; src: url('../assets/fonts/figtree-latin-ext-wght-normal.woff2') format('woff2'); font-weight: 300 900; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+  :root {
+    --ink: #1D2B4A;
+    --muted: #45506A;
+    --tomato-text: #B8401A;
+    --yellow: #FFD23F;
+    --yellow-tint: #FFF3B8;
+    --peach: #FFD9C7;
+    --mint: #7CC6A4;
+    --mint-tint: #D3F0E2;
+    --mint-text: #0F2A1E;
+    --paper: #FFFFFF;
+    --head: 'Fredoka', ui-rounded, system-ui, sans-serif;
+    --body: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.55; }
+  a { color: var(--tomato-text); }
+  a:hover { color: var(--ink); }
+  img { max-width: 100%; display: block; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3 { font-family: var(--head); line-height: 1.08; margin: 0; }
+  h2 { font-size: clamp(30px, 3.6vw, 42px); font-weight: 700; }
+  h3 { font-size: 22px; font-weight: 600; }
+  p { margin: 0; }
+  .eyebrow { font-family: var(--body); font-weight: 700; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--tomato-text); }
+
+  /* sticker components */
+  .card { background: var(--paper); border: 3px solid var(--ink); border-radius: 20px; box-shadow: 6px 6px 0 var(--ink); }
+  .note { border: 2.5px solid var(--ink); border-radius: 8px; box-shadow: 4px 4px 0 var(--ink); padding: 14px 16px; }
+  .pill { display: inline-block; font-size: 14px; font-weight: 700; padding: 3px 12px; border: 2px solid var(--ink); border-radius: 999px; background: var(--mint); color: var(--mint-text); }
+
+  /* nav */
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 3px solid var(--ink); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+  .brand { display: flex; white-space: nowrap; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-family: var(--head); font-weight: 700; font-size: 26px; }
+  .brand img { width: 44px; height: 44px; object-fit: contain; }
+  .brand small { font-weight: 600; font-size: 15px; color: var(--tomato-text); margin-left: 2px; }
+  .navlinks { display: flex; gap: 24px; align-items: center; }
+  .navlinks a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 16px; }
+  .navlinks a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--yellow); }
+
+  /* hero */
+  .hero { background: var(--yellow); border-bottom: 3px solid var(--ink); overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.3fr .7fr; gap: 40px; align-items: center; padding-top: 64px; padding-bottom: 72px; }
+  .hero h1 { font-size: clamp(40px, 5.4vw, 64px); font-weight: 700; margin-top: 14px; }
+  .hero .lead { font-size: 21px; margin-top: 22px; max-width: 560px; }
+  .hero .mascot { width: 240px; margin: 0 auto; transform: rotate(4deg); }
+
+  /* features */
+  section { padding: 88px 0; }
+  .features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 40px; }
+  .feature { padding: 26px; }
+  .feature:nth-child(1) { background: var(--yellow-tint); transform: rotate(-1.2deg); }
+  .feature:nth-child(2) { background: var(--peach); transform: rotate(1deg); }
+  .feature:nth-child(3) { background: var(--mint-tint); transform: rotate(-.6deg); }
+  .feature p { margin-top: 10px; font-size: 17px; }
+
+  /* principle + signup */
+  .signup-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: start; }
+  .principle { padding: 30px; background: var(--mint-tint); transform: rotate(-1.2deg); }
+  .principle .big { font-family: var(--head); font-weight: 700; font-size: 30px; line-height: 1.15; }
+  .principle p { margin-top: 12px; color: var(--mint-text); }
+  .signup { padding: 32px; }
+  .signup p { margin-top: 12px; color: var(--muted); }
+  .form-embed { margin-top: 22px; min-height: 120px; padding: 18px; border: 2px dashed var(--ink); border-radius: 12px; background: #F6F7FB; }
+  .signup .fine { font-size: 15px; margin-top: 14px; }
+
+  footer { padding: 40px 0 56px; font-size: 15px; color: var(--muted); border-top: 3px solid var(--ink); }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; }
+  footer nav { all: unset; display: flex; gap: 20px; flex-wrap: wrap; }
+  footer .legal { flex-basis: 100%; font-size: 13px; }
+
+  @media (max-width: 960px) {
+    .hero .wrap, .signup-grid { grid-template-columns: 1fr; }
+    .hero .mascot { width: 170px; margin: 0; }
+    .features { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 17px; }
+    section { padding: 64px 0; }
+    .navlinks { gap: 14px; }
+    .brand small { display: none; }
+    .hero h1 { font-size: 40px; }
+    .hero .wrap { gap: 24px; padding-top: 48px; padding-bottom: 52px; }
+    .hero .mascot { width: 120px; }
+    .signup { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="../assets/tuck-mascot.png" alt=""><span>Tuck<small>for learners</small></span></a>
+    <div class="navlinks">
+      <a href="../privacy/">Privacy</a>
+      <a href="../support/">Support</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="pill">Coming soon</span>
+      <h1>Tuck Premium</h1>
+      <p class="lead">An AI study coach that works from the questions you've already answered: new quizzes built from your misses, and plain explanations of why an answer was wrong.</p>
+    </div>
+    <img class="mascot" src="../assets/tuck-mascot.png" alt="">
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">What it will do</p>
+      <h2>Study smarter from your own mistakes.</h2>
+      <div class="features">
+        <div class="note feature"><h3>Quizzes from your misses</h3><p>Fresh practice questions built from the questions you missed, so you test the idea, not just the one wording you've seen.</p></div>
+        <div class="note feature"><h3>Why it was wrong</h3><p>A short, plain explanation of why your answer didn't work and what the right one gets that yours missed.</p></div>
+        <div class="note feature"><h3>Free Tuck stays free</h3><p>Saving questions, Study now, practice exams: everything in Tuck today stays free and stays in your browser.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="signup" style="padding-top: 0">
+    <div class="wrap signup-grid">
+      <div class="note principle">
+        <div class="big">Never during your homework.</div>
+        <p>The AI coach only works with questions you've already answered. It never looks at a question you're still working on.</p>
+      </div>
+      <div class="card signup">
+        <h2>Get notified when it's ready</h2>
+        <p>Leave your email and we'll let you know when Tuck Premium is available.</p>
+        <div class="form-embed">
+          [FORM EMBED]
+        </div>
+        <p class="fine">We'll only use your email to tell you about Tuck Premium. See the <a href="../privacy/">privacy policy</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Tuck for Learners</span>
+    <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="../privacy/">Privacy policy</a>
+      <a href="../support/">Support</a>
+      <a href="mailto:ttuck.it.ai@gmail.com">ttuck.it.ai@gmail.com</a>
+    </nav>
+    <p class="legal">Tuck for Learners is an independent project and is not affiliated with, endorsed by or sponsored by McGraw Hill or W. W. Norton &amp; Company. SmartBook and InQuizitive are trademarks of their respective owners.</p>
+  </div>
+</footer>
+
+</body>
+</html>
