@@ -34,6 +34,7 @@
   :root {
     --ink: #1D2B4A;
     --muted: #45506A;
+    --tomato: #E8572A;
     --tomato-text: #B8401A;
     --yellow: #FFD23F;
     --yellow-tint: #FFF3B8;
@@ -78,6 +79,34 @@
   .hero h1 { font-size: clamp(40px, 5.4vw, 64px); font-weight: 700; margin-top: 14px; }
   .hero .lead { font-size: 21px; margin-top: 22px; max-width: 560px; }
   .hero .mascot { width: 240px; margin: 0 auto; transform: rotate(4deg); }
+
+  /* Premium touches: sparkles around the heading, a sweep of light on the band */
+  .sparkle { display: inline-block; overflow: visible; stroke: var(--ink); stroke-width: 1.6; stroke-linejoin: round; animation: twinkle 2.4s ease-in-out infinite; }
+  .sparkle-lg { width: .72em; height: .72em; margin-right: .14em; vertical-align: -.08em; fill: var(--paper); }
+  .sparkle-sm { width: .36em; height: .36em; margin-left: .08em; vertical-align: text-top; fill: var(--tomato); animation-delay: 1.2s; }
+  @keyframes twinkle {
+    0%, 100% { transform: scale(1) rotate(0deg); }
+    50% { transform: scale(.7) rotate(20deg); }
+  }
+  .sheen { position: relative; overflow: hidden; }
+  .sheen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,.85) 50%, transparent 62%) no-repeat;
+    background-size: 260% 100%;
+    background-position: 130% 0;
+    pointer-events: none;
+    animation: sheen 4s ease-in-out infinite;
+  }
+  @keyframes sheen {
+    0% { background-position: 130% 0; }
+    40%, 100% { background-position: -30% 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sheen::after { display: none; animation: none; }
+    .sparkle { animation: none; }
+  }
 
   /* features */
   section { padding: 88px 0; }
@@ -133,11 +162,11 @@
   </div>
 </nav>
 
-<header class="hero">
+<header class="hero sheen">
   <div class="wrap">
     <div>
       <span class="pill">Coming soon</span>
-      <h1>Tuck Premium</h1>
+      <h1><svg class="sparkle sparkle-lg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1C13 8 16 11 23 12C16 13 13 16 12 23C11 16 8 13 1 12C8 11 11 8 12 1Z"/></svg>Tuck Premium<svg class="sparkle sparkle-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1C13 8 16 11 23 12C16 13 13 16 12 23C11 16 8 13 1 12C8 11 11 8 12 1Z"/></svg></h1>
       <p class="lead">An AI study coach that works from the questions you've already answered: new quizzes built from your misses, and plain explanations of why an answer was wrong.</p>
     </div>
     <img class="mascot" src="../assets/tuck-mascot.png" alt="">
